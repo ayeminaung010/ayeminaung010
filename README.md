@@ -1,71 +1,113 @@
 <!-- markdownlint-disable MD013 MD033 -->
 
-# Aye Min Aung
+<div align="center">
 
-## Software Engineering Student | Full-Stack Developer
+# Hi, I'm Aye Min Aung 👋
 
-Problems → Solutions. I build practical web applications and backend services, and I learn by shipping real projects.
+<a href="https://github.com/ayeminaung010">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0969DA&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Software+Engineering+Student;Problems+%E2%86%92+Solutions" alt="Full-Stack Developer" />
+</a>
 
-[LinkedIn](https://www.linkedin.com/in/aye-min-aung/) ·
-[Email](mailto:ayeminung11.ama@gmail.com) ·
-[GitHub](https://github.com/ayeminaung010)
+<p>
+  <a href="https://www.linkedin.com/in/aye-min-aung/"><img src="https://img.shields.io/badge/LinkedIn-Aye%20Min%20Aung-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ayeminung11.ama@gmail.com"><img src="https://img.shields.io/badge/Email-ayeminung11.ama%40gmail.com-0969DA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ayeminaung010&label=Profile%20views&color=0969DA&style=for-the-badge" alt="Profile views" />
+</p>
 
-## About
+</div>
 
-I am a software engineering student at Mae Fah Luang University in Thailand. My work ranges from TypeScript and Java backend services to React, Vue, and React Native frontends, with a growing focus on automation and AI-enabled tools.
+## About Me
 
-- **Currently looking for:** a paid software engineering internship in Thailand, or a remote internship / junior role.
-- I care about readable code, maintainable architecture, and software that solves a concrete problem.
-- I build in public — most of what I learn ends up as a repository here.
+🎓 Software engineering student at **Mae Fah Luang University**, Thailand
+💼 Looking for a **paid software engineering internship** in Thailand, or a remote internship / junior role
+🛠️ I build practical web applications and backend services — TypeScript and Java on the backend, React, Vue, and React Native on the frontend
+🌱 Currently deepening production backend skills: API design, testing, and deployment
+⚡ I learn by shipping — most of what I learn ends up as a repository here
 
-## What I Work With
+## Tech Stack
 
-| Area | Technologies |
-| --- | --- |
-| Languages | TypeScript, JavaScript, Java, Python, PHP, C++ |
-| Frontend | React, Next.js, Vue, React Native / Expo, Tailwind CSS |
-| Backend | Node.js, Express, Spring Boot, Laravel, REST APIs, Socket.IO |
-| Data & tools | PostgreSQL, MySQL, MongoDB, Firebase, Supabase, Docker, Git, GitHub |
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=ts,js,java,python,php,cpp" alt="Languages" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,html,css" alt="Frontend" />
+
+**Backend & Data**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,laravel,postgres,mysql,mongodb,firebase,supabase" alt="Backend and data" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,vscode,postman" alt="Tools" />
+
+</div>
 
 ## Selected Projects
 
-### [ACE Shop](https://github.com/ayeminaung010/ace-shop)
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-Online store and back office for a Myanmar retailer, built with Spring Boot 3.5, Java 21, MySQL, and Docker Compose. Includes catalog, cart and checkout, mobile-wallet payments (KBZPay / WavePay / AYA Pay) with payment-proof upload, staff order review, and email notifications.
+### 🛒 [ACE Shop](https://github.com/ayeminaung010/ace-shop)
 
-### [Docora](https://github.com/ayeminaung010/docora)
+Online store and back office for a Myanmar retailer — catalog, cart, checkout, mobile-wallet payments (KBZPay / WavePay / AYA Pay) with payment-proof upload, staff order review, and email notifications.
 
-Online doctor consultation app: Expo / React Native frontend with a Node.js, Express, and TypeScript backend, MongoDB, JWT authentication, and Socket.IO real-time chat. Doctor search, schedules, consultations, reviews, and notifications.
+`Spring Boot` `Java 21` `MySQL` `Docker`
 
-### [LINE Translate Bot](https://github.com/ayeminaung010/line-translate-bot)
+    </td>
+    <td width="50%" valign="top">
 
-TypeScript bot on the LINE Messaging API that translates messages using Google Gemini. Deploy-your-own on Vercel — API keys stay in your own environment.
+### 🩺 [Docora](https://github.com/ayeminaung010/docora)
 
-### [Bank Statement Analyzer (K Plus)](https://github.com/ayeminaung010/bank_statement_analyzer_k_plus)
+Online doctor consultation app — doctor search, schedules, consultations, reviews, notifications, and real-time chat.
 
-Python web tool that parses PDF bank statements, categorizes transactions with AI, and exports charts and Excel reports.
+`React Native` `TypeScript` `Express` `MongoDB` `Socket.IO`
 
-### [Live Chat](https://github.com/ayeminaung010/live-chat)
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
-Real-time chat application built with Vue and Firebase.
+### 💬 [LINE Translate Bot](https://github.com/ayeminaung010/line-translate-bot)
 
-## Currently Learning
+LINE Messaging API bot that translates messages with Google Gemini. Deploy-your-own on Vercel — keys stay in your own environment.
 
-Production backend development: API design, testing, deployment, and the engineering practices that keep software reliable as it grows.
+`TypeScript` `LINE API` `Gemini` `Vercel`
+
+    </td>
+    <td width="50%" valign="top">
+
+### 🏦 [Bank Statement Analyzer](https://github.com/ayeminaung010/bank_statement_analyzer_k_plus)
+
+Parses K Plus PDF bank statements, categorizes transactions with AI, and exports charts and Excel reports.
+
+`Python` `AI` `Excel`
+
+    </td>
+  </tr>
+</table>
 
 ## GitHub Activity
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ayeminaung010&theme=github" alt="Aye Min Aung's GitHub activity summary" width="95%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ayeminaung010&theme=github" alt="GitHub activity summary" width="95%" />
 </div>
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/0969da/ayeminaung010" alt="Aye Min Aung's GitHub contribution activity" width="95%">
+  <img src="https://ghchart.rshah.org/0969da/ayeminaung010" alt="Contribution activity" width="95%" />
 </div>
 
-## Let's Connect
+---
 
-I am open to internship opportunities, collaborations, and connecting with developers building useful software.
+<div align="center">
 
-<a href="mailto:ayeminung11.ama@gmail.com"><img src="https://img.shields.io/badge/Email-ayeminung11.ama%40gmail.com-0969DA?style=flat-square&logo=gmail&logoColor=white" alt="Email Aye Min Aung"></a>
-<a href="https://www.linkedin.com/in/aye-min-aung/"><img src="https://img.shields.io/badge/LinkedIn-Aye%20Min%20Aung-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
+**Open to internship opportunities and collaborations — let's connect.**
+
+<a href="https://www.linkedin.com/in/aye-min-aung/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:ayeminung11.ama@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-0969DA?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+
+</div>
