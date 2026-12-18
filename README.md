@@ -2,7 +2,7 @@
 
 # Aye Min Aung
 
-## Software Engineering Student | Full-Stack Web Development
+## Software Engineering Student | Full-Stack Developer
 
 Problems → Solutions. I build practical web applications and backend services, and I learn by shipping real projects.
 
