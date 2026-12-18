@@ -49,46 +49,30 @@
 ## Selected Projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-
-### 🛒 [ACE Shop](https://github.com/ayeminaung010/ace-shop)
-
-Online store and back office for a Myanmar retailer — catalog, cart, checkout, mobile-wallet payments (KBZPay / WavePay / AYA Pay) with payment-proof upload, staff order review, and email notifications.
-
-`Spring Boot` `Java 21` `MySQL` `Docker`
-
-    </td>
-    <td width="50%" valign="top">
-
-### 🩺 [Docora](https://github.com/ayeminaung010/docora)
-
-Online doctor consultation app — doctor search, schedules, consultations, reviews, notifications, and real-time chat.
-
-`React Native` `TypeScript` `Express` `MongoDB` `Socket.IO`
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### 💬 [LINE Translate Bot](https://github.com/ayeminaung010/line-translate-bot)
-
-LINE Messaging API bot that translates messages with Google Gemini. Deploy-your-own on Vercel — keys stay in your own environment.
-
-`TypeScript` `LINE API` `Gemini` `Vercel`
-
-    </td>
-    <td width="50%" valign="top">
-
-### 🏦 [Bank Statement Analyzer](https://github.com/ayeminaung010/bank_statement_analyzer_k_plus)
-
-Parses K Plus PDF bank statements, categorizes transactions with AI, and exports charts and Excel reports.
-
-`Python` `AI` `Excel`
-
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🛒 <a href="https://github.com/ayeminaung010/ace-shop">ACE Shop</a></h3>
+<p>Online store and back office for a Myanmar retailer — catalog, cart, checkout, mobile-wallet payments (KBZPay / WavePay / AYA Pay) with payment-proof upload, staff order review, and email notifications.</p>
+<p><code>Spring Boot</code> <code>Java 21</code> <code>MySQL</code> <code>Docker</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>🩺 <a href="https://github.com/ayeminaung010/docora">Docora</a></h3>
+<p>Online doctor consultation app — doctor search, schedules, consultations, reviews, notifications, and real-time chat.</p>
+<p><code>React Native</code> <code>TypeScript</code> <code>Express</code> <code>MongoDB</code> <code>Socket.IO</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>💬 <a href="https://github.com/ayeminaung010/line-translate-bot">LINE Translate Bot</a></h3>
+<p>LINE Messaging API bot that translates messages with Google Gemini. Deploy-your-own on Vercel — keys stay in your own environment.</p>
+<p><code>TypeScript</code> <code>LINE API</code> <code>Gemini</code> <code>Vercel</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>🏦 <a href="https://github.com/ayeminaung010/bank_statement_analyzer_k_plus">Bank Statement Analyzer</a></h3>
+<p>Parses K Plus PDF bank statements, categorizes transactions with AI, and exports charts and Excel reports.</p>
+<p><code>Python</code> <code>AI</code> <code>Excel</code></p>
+</td>
+</tr>
 </table>
 
 ## GitHub Activity
