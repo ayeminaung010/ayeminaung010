@@ -2,56 +2,56 @@
 
 # Aye Min Aung
 
-## Software Developer | Web Applications & Backend Services
+## Software Engineering Student | Full-Stack Web Development
 
-Building practical products, learning in public, and improving one system at a time.
+Problems → Solutions. I build practical web applications and backend services, and I learn by shipping real projects.
 
-[LinkedIn](https://www.linkedin.com/in/aye-min-aung-82886823a/) ·
+[LinkedIn](https://www.linkedin.com/in/aye-min-aung/) ·
 [Email](mailto:ayeminung11.ama@gmail.com) ·
 [GitHub](https://github.com/ayeminaung010)
 
 ## About
 
-I am a Bangkok-based software developer who enjoys turning ideas into useful web applications and backend services. My projects range from TypeScript APIs and automation tools to React, Vue, Laravel, and Spring Boot applications.
+I am a software engineering student at Mae Fah Luang University in Thailand. My work ranges from TypeScript and Java backend services to React, Vue, and React Native frontends, with a growing focus on automation and AI-enabled tools.
 
-- I care about readable code, maintainable architecture, and thoughtful user experiences.
-- I am currently exploring AI-enabled developer tools, video workflows, and automation.
-- I learn by building: each project is an opportunity to practice a technology and solve a concrete problem.
+- **Currently looking for:** a paid software engineering internship in Thailand, or a remote internship / junior role.
+- I care about readable code, maintainable architecture, and software that solves a concrete problem.
+- I build in public — most of what I learn ends up as a repository here.
 
 ## What I Work With
 
 | Area | Technologies |
 | --- | --- |
-| Languages | TypeScript, JavaScript, Python, PHP, Java, C++ |
-| Frontend | React, Vue, Next.js, HTML, CSS, Tailwind CSS |
-| Backend | Node.js, Laravel, Spring Boot, REST APIs |
-| Data and tools | PostgreSQL, Firebase, Redux Toolkit, Git, GitHub |
+| Languages | TypeScript, JavaScript, Java, Python, PHP, C++ |
+| Frontend | React, Next.js, Vue, React Native / Expo, Tailwind CSS |
+| Backend | Node.js, Express, Spring Boot, Laravel, REST APIs, Socket.IO |
+| Data & tools | PostgreSQL, MySQL, MongoDB, Firebase, Supabase, Docker, Git, GitHub |
 
-## Selected Work
+## Selected Projects
 
-### [Docora Backend](https://github.com/ayeminaung010/docora_backend)
+### [ACE Shop](https://github.com/ayeminaung010/ace-shop)
 
-TypeScript backend project with a focus on API and application architecture. This is the repository that best represents my current direction toward maintainable backend systems.
+Online store and back office for a Myanmar retailer, built with Spring Boot 3.5, Java 21, MySQL, and Docker Compose. Includes catalog, cart and checkout, mobile-wallet payments (KBZPay / WavePay / AYA Pay) with payment-proof upload, staff order review, and email notifications.
 
-### [Video Recapper](https://github.com/ayeminaung010/video_recapper) · [Video API](https://github.com/ayeminaung010/video-api)
+### [Docora](https://github.com/ayeminaung010/docora)
 
-A pair of projects exploring video-processing workflows across TypeScript and Python. Together they reflect my interest in practical automation and AI-adjacent product ideas.
+Online doctor consultation app: Expo / React Native frontend with a Node.js, Express, and TypeScript backend, MongoDB, JWT authentication, and Socket.IO real-time chat. Doctor search, schedules, consultations, reviews, and notifications.
 
 ### [LINE Translate Bot](https://github.com/ayeminaung010/line-translate-bot)
 
-An integration-focused TypeScript project that connects an application workflow with a messaging platform and translation capabilities.
+TypeScript bot on the LINE Messaging API that translates messages using Google Gemini. Deploy-your-own on Vercel — API keys stay in your own environment.
 
-### [Dummy Products Store](https://github.com/ayeminaung010/dummy-porducts)
+### [Bank Statement Analyzer (K Plus)](https://github.com/ayeminaung010/bank_statement_analyzer_k_plus)
 
-React e-commerce project using API data and Redux / Redux Toolkit for state management.
+Python web tool that parses PDF bank statements, categorizes transactions with AI, and exports charts and Excel reports.
 
 ### [Live Chat](https://github.com/ayeminaung010/live-chat)
 
-Real-time chat application built with Vue and Firebase, with an emphasis on client-side interaction and hosted backend services.
+Real-time chat application built with Vue and Firebase.
 
 ## Currently Learning
 
-I am deepening my understanding of production backend development, API design, testing, deployment, and the engineering practices that help software stay reliable as it grows.
+Production backend development: API design, testing, deployment, and the engineering practices that keep software reliable as it grows.
 
 ## GitHub Activity
 
@@ -65,7 +65,7 @@ I am deepening my understanding of production backend development, API design, t
 
 ## Let's Connect
 
-I am open to connecting with developers, collaborators, and teams building useful software.
+I am open to internship opportunities, collaborations, and connecting with developers building useful software.
 
 <a href="mailto:ayeminung11.ama@gmail.com"><img src="https://img.shields.io/badge/Email-ayeminung11.ama%40gmail.com-0969DA?style=flat-square&logo=gmail&logoColor=white" alt="Email Aye Min Aung"></a>
-<a href="https://www.linkedin.com/in/aye-min-aung-82886823a/"><img src="https://img.shields.io/badge/LinkedIn-Aye%20Min%20Aung-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
+<a href="https://www.linkedin.com/in/aye-min-aung/"><img src="https://img.shields.io/badge/LinkedIn-Aye%20Min%20Aung-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
