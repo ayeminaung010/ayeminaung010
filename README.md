@@ -19,7 +19,7 @@
 ## About Me
 
 🎓 Software engineering student at **Mae Fah Luang University**, Thailand
-💼 Looking for a **paid software engineering internship** in Thailand, or a remote internship / junior role
+💼 Looking for a **software engineering internship** in Thailand, or a remote internship / junior role
 🛠️ I build practical web applications and backend services — TypeScript and Java on the backend, React, Vue, and React Native on the frontend
 🌱 Currently deepening production backend skills: API design, testing, and deployment
 ⚡ I learn by shipping — most of what I learn ends up as a repository here
