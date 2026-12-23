@@ -4,8 +4,11 @@
 
 # Hi, I'm Aye Min Aung 👋
 
+**Full-stack developer and software engineering student at Mae Fah Luang University, Thailand.**
+**Looking for a software engineering internship in Thailand, or a remote internship / junior role.**
+
 <a href="https://github.com/ayeminaung010">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0969DA&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Software+Engineering+Student;Problems+%E2%86%92+Solutions" alt="Full-Stack Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0969DA&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;TypeScript+%2B+Java+backends;React+%C2%B7+Vue+%C2%B7+React+Native;Open+to+internships" alt="Full-Stack Developer" />
 </a>
 
 <p>
@@ -16,15 +19,43 @@
 
 </div>
 
-## About Me
+## About me
 
-🎓 Software engineering student at **Mae Fah Luang University**, Thailand
-💼 Looking for a **software engineering internship** in Thailand, or a remote internship / junior role
-🛠️ I build practical web applications and backend services — TypeScript and Java on the backend, React, Vue, and React Native on the frontend
-🌱 Currently deepening production backend skills: API design, testing, and deployment
-⚡ I learn by shipping — most of what I learn ends up as a repository here
+I build practical web apps and backend services: **TypeScript and Java** on the backend, **React, Vue and React Native** on the frontend. I learn by shipping, so most of what I learn ends up as a repository here.
 
-## Tech Stack
+Right now I'm deepening my production backend skills: **API design, testing and deployment**.
+
+## Featured projects
+
+### 🛒 [ACE Shop](https://github.com/ayeminaung010/ace-shop) · online store and back office
+
+A store for a Myanmar retailer. Customers pay by mobile wallet (KBZPay, WavePay, AYA Pay) and upload proof of payment; staff confirm or reject each order in a back office, and the customer is emailed at every step.
+
+- Started as a team project, then reworked on my own: fixed its security and checkout bugs, redesigned the storefront and back office, and upgraded it to Spring Boot 3.5 and Java 21
+- Prices are always read from the server, and stock is reserved in one transaction, so orders can't be underpriced or oversold
+- Tests cover every security rule; the whole shop runs with one `docker compose up`, seeded with demo data
+
+`Java 21` `Spring Boot` `Spring Security` `MySQL` `Thymeleaf` `Docker`
+
+### 🩺 [Docora](https://github.com/ayeminaung010/docora) · online doctor consultations
+
+A mobile app for patients and doctors: doctor search, schedules, consultations, reviews, notifications and real-time chat, backed by a REST API.
+
+`React Native` `Expo` `TypeScript` `Express` `MongoDB` `Socket.IO` `Firebase`
+
+### 💬 [LINE Translate Bot](https://github.com/ayeminaung010/line-translate-bot) · open-source translation bot
+
+A LINE bot that translates every message with Google Gemini on the free tier. Anyone can deploy their own copy to Vercel in one click, so their API keys stay in their own environment.
+
+`TypeScript` `LINE Messaging API` `Gemini` `Vercel`
+
+### 🏦 [Bank Statement Analyzer](https://github.com/ayeminaung010/bank_statement_analyzer_k_plus) · personal finance tool
+
+Reads K Plus PDF bank statements, categorizes transactions with AI, charts spending, and exports formatted Excel reports.
+
+`Python` `Flask` `pdfplumber` `pandas` `AI`
+
+## Tech stack
 
 <div align="center">
 
@@ -36,7 +67,7 @@
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,html,css" alt="Frontend" />
 
-**Backend & Data**
+**Backend & data**
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,spring,laravel,postgres,mysql,mongodb,firebase,supabase" alt="Backend and data" />
 
@@ -46,36 +77,7 @@
 
 </div>
 
-## Selected Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🛒 <a href="https://github.com/ayeminaung010/ace-shop">ACE Shop</a></h3>
-<p>Online store and back office for a Myanmar retailer — catalog, cart, checkout, mobile-wallet payments (KBZPay / WavePay / AYA Pay) with payment-proof upload, staff order review, and email notifications.</p>
-<p><code>Spring Boot</code> <code>Java 21</code> <code>MySQL</code> <code>Docker</code></p>
-</td>
-<td width="50%" valign="top">
-<h3>🩺 <a href="https://github.com/ayeminaung010/docora">Docora</a></h3>
-<p>Online doctor consultation app — doctor search, schedules, consultations, reviews, notifications, and real-time chat.</p>
-<p><code>React Native</code> <code>TypeScript</code> <code>Express</code> <code>MongoDB</code> <code>Socket.IO</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>💬 <a href="https://github.com/ayeminaung010/line-translate-bot">LINE Translate Bot</a></h3>
-<p>LINE Messaging API bot that translates messages with Google Gemini. Deploy-your-own on Vercel — keys stay in your own environment.</p>
-<p><code>TypeScript</code> <code>LINE API</code> <code>Gemini</code> <code>Vercel</code></p>
-</td>
-<td width="50%" valign="top">
-<h3>🏦 <a href="https://github.com/ayeminaung010/bank_statement_analyzer_k_plus">Bank Statement Analyzer</a></h3>
-<p>Parses K Plus PDF bank statements, categorizes transactions with AI, and exports charts and Excel reports.</p>
-<p><code>Python</code> <code>AI</code> <code>Excel</code></p>
-</td>
-</tr>
-</table>
-
-## GitHub Activity
+## GitHub activity
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ayeminaung010&theme=github" alt="GitHub activity summary" width="95%" />
@@ -89,7 +91,7 @@
 
 <div align="center">
 
-**Open to internship opportunities and collaborations — let's connect.**
+**Hiring an intern or want to build something together? I'd love to hear from you.**
 
 <a href="https://www.linkedin.com/in/aye-min-aung/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:ayeminung11.ama@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-0969DA?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
