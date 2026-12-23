@@ -12,7 +12,7 @@
 </a>
 
 <p>
-  <a href="https://www.linkedin.com/in/aye-min-aung/"><img src="https://img.shields.io/badge/LinkedIn-Aye%20Min%20Aung-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/aye-min-aung-82886823a/"><img src="https://img.shields.io/badge/LinkedIn-Aye%20Min%20Aung-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:ayeminung11.ama@gmail.com"><img src="https://img.shields.io/badge/Email-ayeminung11.ama%40gmail.com-0969DA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=ayeminaung010&label=Profile%20views&color=0969DA&style=for-the-badge" alt="Profile views" />
 </p>
@@ -101,7 +101,7 @@ Right now I'm deepening my production backend skills: **API design, testing and 
 
 **Hiring an intern or want to build something together? I'd love to hear from you.**
 
-<a href="https://www.linkedin.com/in/aye-min-aung/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/aye-min-aung-82886823a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:ayeminung11.ama@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-0969DA?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
