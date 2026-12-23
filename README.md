@@ -27,33 +27,41 @@ Right now I'm deepening my production backend skills: **API design, testing and 
 
 ## Featured projects
 
-### 🛒 [ACE Shop](https://github.com/ayeminaung010/ace-shop) · online store and back office
-
-A store for a Myanmar retailer. Customers pay by mobile wallet (KBZPay, WavePay, AYA Pay) and upload proof of payment; staff confirm or reject each order in a back office, and the customer is emailed at every step.
-
-- Started as a team project, then reworked on my own: fixed its security and checkout bugs, redesigned the storefront and back office, and upgraded it to Spring Boot 3.5 and Java 21
-- Prices are always read from the server, and stock is reserved in one transaction, so orders can't be underpriced or oversold
-- Tests cover every security rule; the whole shop runs with one `docker compose up`, seeded with demo data
-
-`Java 21` `Spring Boot` `Spring Security` `MySQL` `Thymeleaf` `Docker`
-
-### 🩺 [Docora](https://github.com/ayeminaung010/docora) · online doctor consultations
-
-A mobile app for patients and doctors: doctor search, schedules, consultations, reviews, notifications and real-time chat, backed by a REST API.
-
-`React Native` `Expo` `TypeScript` `Express` `MongoDB` `Socket.IO` `Firebase`
-
-### 💬 [LINE Translate Bot](https://github.com/ayeminaung010/line-translate-bot) · open-source translation bot
-
-A LINE bot that translates every message with Google Gemini on the free tier. Anyone can deploy their own copy to Vercel in one click, so their API keys stay in their own environment.
-
-`TypeScript` `LINE Messaging API` `Gemini` `Vercel`
-
-### 🏦 [Bank Statement Analyzer](https://github.com/ayeminaung010/bank_statement_analyzer_k_plus) · personal finance tool
-
-Reads K Plus PDF bank statements, categorizes transactions with AI, charts spending, and exports formatted Excel reports.
-
-`Python` `Flask` `pdfplumber` `pandas` `AI`
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🛒 <a href="https://github.com/ayeminaung010/ace-shop">ACE Shop</a></h3>
+<p><em>Online store and back office</em></p>
+<p>A store for a Myanmar retailer. Customers pay by mobile wallet (KBZPay, WavePay, AYA Pay) and upload proof of payment; staff confirm or reject each order in a back office, and the customer is emailed at every step.</p>
+<ul>
+<li>Started as a team project, then reworked on my own: fixed its security and checkout bugs, redesigned the storefront and back office, and upgraded it to Spring Boot 3.5 and Java 21</li>
+<li>Prices are always read from the server, and stock is reserved in one transaction, so orders can't be underpriced or oversold</li>
+<li>Tests cover every security rule; the whole shop runs with one <code>docker compose up</code>, seeded with demo data</li>
+</ul>
+<p><code>Java 21</code> <code>Spring Boot</code> <code>Spring Security</code> <code>MySQL</code> <code>Thymeleaf</code> <code>Docker</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>🩺 <a href="https://github.com/ayeminaung010/docora">Docora</a></h3>
+<p><em>Online doctor consultations</em></p>
+<p>A mobile app for patients and doctors: doctor search, schedules, consultations, reviews, notifications and real-time chat, backed by a REST API.</p>
+<p><code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>Express</code> <code>MongoDB</code> <code>Socket.IO</code> <code>Firebase</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>💬 <a href="https://github.com/ayeminaung010/line-translate-bot">LINE Translate Bot</a></h3>
+<p><em>Open-source translation bot</em></p>
+<p>A LINE bot that translates every message with Google Gemini on the free tier. Anyone can deploy their own copy to Vercel in one click, so their API keys stay in their own environment.</p>
+<p><code>TypeScript</code> <code>LINE Messaging API</code> <code>Gemini</code> <code>Vercel</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>🏦 <a href="https://github.com/ayeminaung010/bank_statement_analyzer_k_plus">Bank Statement Analyzer</a></h3>
+<p><em>Personal finance tool</em></p>
+<p>Reads K Plus PDF bank statements, categorizes transactions with AI, charts spending, and exports formatted Excel reports.</p>
+<p><code>Python</code> <code>Flask</code> <code>pdfplumber</code> <code>pandas</code> <code>AI</code></p>
+</td>
+</tr>
+</table>
 
 ## Tech stack
 
